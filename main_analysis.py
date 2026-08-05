@@ -2,7 +2,7 @@
 """
 Main privacy exposure analysis script with enhanced capabilities.
 
-This script demonstrates the three core functionalities:
+This script demonstrates the three core functionalities using the updated OOP pipeline:
 1. Check what details have been leaked
 2. Check where the data has been leaked
 3. Predict future leaks using ML model
@@ -15,12 +15,14 @@ Usage:
 
 import sys
 import argparse
-from privacy_score.ner_extractor import extract
-from privacy_score.scoring import analyze_entities, generate_comprehensive_report
-from privacy_score.ml_model import train_model_synthetic, load_model
 import json
 import os
 from datetime import datetime
+
+from privacy_score.api_clients import APIClient
+from privacy_score.ner_extractor import NERExtractor
+from privacy_score.ml_model_fixed import MLModel
+from privacy_score.scoring import PrivacyScoreCalculator
 
 def analyze_text(text, verbose=False):
     """
@@ -37,69 +39,63 @@ def analyze_text(text, verbose=False):
         print("🔍 Starting Privacy Exposure Analysis...")
         print("=" * 50)
     
+    # Initialize components
+    if verbose:
+        print("📡 Initializing API client, NER extractor, and ML model...")
+    api_client = APIClient()
+    ner_extractor = NERExtractor()
+    ml_model = MLModel()
+    calculator = PrivacyScoreCalculator(api_client, ner_extractor, ml_model)
+    
     # Extract entities
-    entities = extract(text)
+    if verbose:
+        print("📝 Extracting personal entities from input text...")
+    entities = ner_extractor.extract_entities(text)
     
     if not entities:
         return {
-            "status": "no_entities",
-            "message": "No personal information detected in the text."
+            "error": "No personal information detected in the text."
         }
     
     if verbose:
-        print(f"\n📝 Entities Detected ({len(entities)}):")
+        print(f"📝 Entities Detected ({len(entities)}):")
         for ent in entities:
-            print(f"  • {ent['entity']} ({ent['type']})")
+            print(f"  • {ent['text']} ({ent['label']})")
     
-    # Ensure ML model exists
-    model_path = "data/processed/leak_predictor.pkl"
-    if not os.path.exists(model_path):
-        if verbose:
-            print("\n🤖 Training ML model (first time setup)...")
-        os.makedirs("data/processed", exist_ok=True)
-        try:
-            train_model_synthetic(n=1000, save_path=model_path)
-            if verbose:
-                print("✅ ML model ready!")
-        except Exception as e:
-            if verbose:
-                print(f"⚠️  ML model training failed: {e}")
+    # Find the first email address in the extracted entities to query the API
+    email = next((ent['text'] for ent in entities if ent['label'] == 'EMAIL'), 'analysis@example.com')
     
-    # Perform comprehensive analysis
     if verbose:
-        print("\n🔬 Analyzing breach data...")
-    
-    try:
-        analysis_result = analyze_entities(entities)
-        analysis_result["timestamp"] = datetime.now().isoformat()
-        analysis_result["input_text_preview"] = text[:100] + "..." if len(text) > 100 else text
+        print(f"🔬 Querying breach database and calculating score for target: {email}")
         
-        return analysis_result
+    try:
+        personal_data = {
+            'text': text,
+            'entities': entities
+        }
+        
+        result = calculator.calculate_comprehensive_score(email, personal_data)
+        result["timestamp"] = datetime.now().isoformat()
+        result["input_text_preview"] = text[:100] + "..." if len(text) > 100 else text
+        return result
         
     except Exception as e:
         return {
-            "status": "error",
-            "message": f"Analysis failed: {str(e)}",
+            "error": f"Analysis failed: {str(e)}",
             "entities_found": len(entities)
         }
 
-def print_summary_report(analysis_result):
+def print_summary_report(result):
     """Print a concise summary report."""
-    
-    if analysis_result.get("status") in ["no_entities", "error"]:
-        print(f"⚠️  {analysis_result['message']}")
+    if "error" in result:
+        print(f"⚠️  {result['error']}")
         return
-    
-    summary = analysis_result["summary"]
-    leaked_details = analysis_result["leaked_details"]
-    leak_sources = analysis_result["leak_sources"]
-    future_risk = analysis_result["future_risk"]
-    
+        
     print("\n📊 PRIVACY EXPOSURE SUMMARY")
     print("=" * 40)
     
     # Overall status
-    risk_level = summary["overall_risk_level"]
+    risk_level = result["risk_level"].upper()
     risk_emoji = {
         "LOW": "🟢",
         "MEDIUM": "🟡", 
@@ -108,111 +104,107 @@ def print_summary_report(analysis_result):
     }.get(risk_level, "❓")
     
     print(f"\n{risk_emoji} Overall Risk Level: {risk_level}")
-    print(f"📈 Rule-based Score: {analysis_result['rule_score']:.1f}")
-    print(f"🎯 Confidence: {future_risk['confidence_score']:.1%}")
+    print(f"📈 Privacy Exposure Score: {result['overall_score']:.1f}/100 (lower is better)")
     
     # Quick stats
+    leaked = result['leaked_details']
+    locations = result['leak_locations']
+    future = result['future_risk_prediction']
+    
     print(f"\n📊 Quick Stats:")
-    print(f"  • Entities Analyzed: {summary['total_entities_analyzed']}")
-    print(f"  • Breaches Found: {summary['total_breaches_found']}")
-    print(f"  • Critical Exposures: {summary['critical_exposures_count']}")
-    print(f"  • High-Risk Sources: {summary['high_risk_sources_count']}")
+    print(f"  • Total Breaches Found: {leaked.get('total_breaches', 0)}")
+    print(f"  • Exposed Data Types: {len(leaked.get('data_types_exposed', []))}")
+    print(f"  • Sensitive Fields Leaked: {len(leaked.get('sensitive_data_exposed', []))}")
     
-    # What was leaked
-    if leaked_details["data_types_exposed"]:
-        print(f"\n🔓 Top Data Types Exposed:")
-        for data_type, count in list(leaked_details["data_types_exposed"].most_common(3)):
-            print(f"  • {data_type} ({count}x)")
-    
-    # Where it was leaked
-    if leak_sources["source_categories"]:
+    # Top data types
+    if leaked.get("data_types_exposed"):
+        print(f"\n🔓 Exposed Data Types:")
+        for dt in list(leaked["data_types_exposed"])[:3]:
+            print(f"  • {dt}")
+            
+    # Breach locations
+    if locations.get("categories"):
         print(f"\n🌐 Breach Source Categories:")
-        for category, count in list(leak_sources["source_categories"].most_common(3)):
-            print(f"  • {category.replace('_', ' ').title()} ({count})")
-    
-    # Future risk
-    if future_risk["ml_prediction"] and future_risk["ml_prediction"].get("probability"):
-        ml_prob = future_risk["ml_prediction"]["probability"]
-        print(f"\n🔮 Future Breach Probability: {ml_prob:.1%}")
-    
-    # Top recommendations
-    if future_risk["recommendations"]:
-        print(f"\n💡 Top Recommendations:")
-        for i, rec in enumerate(future_risk["recommendations"][:3], 1):
+        for cat, count in list(locations["categories"].items())[:3]:
+            print(f"  • {cat.replace('_', ' ').title()} ({count})")
+            
+    # Future Risk
+    if future.get("ml_available"):
+        print(f"\n🔮 Future Breach Risk: {future.get('predicted_risk_score', 0.0) * 100:.1f}%")
+        print(f"🎯 Prediction Confidence: {future.get('confidence', 0.0) * 100:.1f}%")
+        if future.get("risk_factors"):
+            print("🚨 Core Risk Factors:")
+            for rf in future["risk_factors"]:
+                print(f"  • {rf}")
+                
+    # Recommendations
+    if result.get("recommendations"):
+        print(f"\n💡 Recommendations:")
+        for i, rec in enumerate(result["recommendations"][:3], 1):
             print(f"  {i}. {rec}")
-    
-    print(f"\n📅 Analysis completed at: {analysis_result.get('timestamp', 'Unknown')}")
+            
+    print(f"\n📅 Analysis completed at: {result.get('timestamp', 'Unknown')}")
 
-def print_detailed_report(analysis_result):
+def print_detailed_report(result):
     """Print a comprehensive detailed report."""
-    
-    if analysis_result.get("status") in ["no_entities", "error"]:
-        print(f"⚠️  {analysis_result['message']}")
+    if "error" in result:
+        print(f"⚠️  {result['error']}")
         return
-    
-    # Generate and display comprehensive report
-    report = generate_comprehensive_report(analysis_result)
-    
+        
     print("\n📄 COMPREHENSIVE PRIVACY EXPOSURE REPORT")
     print("=" * 60)
     
     # Executive Summary
-    exec_summary = report["executive_summary"]
     print(f"\n🎯 EXECUTIVE SUMMARY")
-    print(f"  Overall Risk: {exec_summary['overall_risk_level']}")
-    print(f"  Entities Analyzed: {exec_summary['entities_analyzed']}")
-    print(f"  Breaches Discovered: {exec_summary['breaches_discovered']}")
-    print(f"  Critical Exposures: {exec_summary['critical_exposures']}")
-    print(f"  Urgency Level: {exec_summary['recommendation_urgency']}")
-    print(f"  Confidence Score: {exec_summary['confidence_score']:.1%}")
+    print(f"  Target Email: {result['email']}")
+    print(f"  Overall Risk Level: {result['risk_level'].upper()}")
+    print(f"  Overall Score: {result['overall_score']:.1f}/100")
+    
+    leaked = result['leaked_details']
+    locations = result['leak_locations']
+    future = result['future_risk_prediction']
+    
+    print(f"  Breaches Discovered: {leaked.get('total_breaches', 0)}")
+    print(f"  Sensitive Fields Leaked: {len(leaked.get('sensitive_data_exposed', []))}")
+    print(f"  Confidence Score: {future.get('confidence', 0.0):.1%}")
     
     # Detailed Findings
-    findings = report["detailed_findings"]
     print(f"\n🔍 DETAILED FINDINGS")
-    
-    if findings["data_types_exposed"]:
+    if leaked.get("data_types_exposed"):
         print(f"  Data Types Exposed:")
-        for data_type, count in findings["data_types_exposed"].items():
-            print(f"    • {data_type}: {count}")
-    
-    sensitive = findings["sensitive_information"]
-    print(f"  Sensitive Information Categories:")
-    for category, count in sensitive.items():
-        if count > 0:
-            print(f"    • {category.replace('_', ' ').title()}: {count}")
-    
-    if findings["source_categories"]:
+        for dt in leaked["data_types_exposed"]:
+            print(f"    • {dt}")
+            
+    if leaked.get("sensitive_data_exposed"):
+        print(f"  Sensitive Exposures:")
+        for item in leaked["sensitive_data_exposed"]:
+            print(f"    • [!] {item['type']} leaked in {item['source']} ({item['date']})")
+            
+    if locations.get("categories"):
         print(f"  Breach Source Categories:")
-        for category, count in findings["source_categories"].items():
-            print(f"    • {category.replace('_', ' ').title()}: {count}")
-    
+        for cat, count in locations["categories"].items():
+            print(f"    • {cat.replace('_', ' ').title()}: {count}")
+            
+    if locations.get("sources"):
+        print(f"  Breach Locations:")
+        for src in locations["sources"][:10]: # limit to top 10
+            print(f"    • {src['name']} ({src['category']}) - Date: {src['date']}, Risk Score: {src['risk_score']:.2f}")
+            
     # Risk Assessment
-    risk_assessment = report["risk_assessment"]
     print(f"\n⚡ RISK ASSESSMENT")
-    print(f"  Current Exposure Level: {risk_assessment['current_exposure']['level']}")
-    print(f"  Rule-based Score: {risk_assessment['current_exposure']['rule_based_score']:.1f}")
-    
-    ml_pred = risk_assessment['current_exposure']['ml_prediction']
-    if ml_pred and ml_pred.get('probability') is not None:
-        print(f"  ML Prediction: {ml_pred['probability']:.1%} future breach probability")
-    
-    print(f"  Future Risk Timeline:")
-    for timeframe, risk in risk_assessment["future_risk_timeline"].items():
-        print(f"    • {timeframe.replace('_', ' ').title()}: {risk:.1f}%")
-    
+    print(f"  Current Exposure Level: {result['risk_level'].upper()}")
+    if future.get("ml_available"):
+        print(f"  ML Predicted Future Risk Probability: {future.get('predicted_risk_score', 0.0):.1%}")
+        if future.get("risk_factors"):
+            print("  Core Risk Factors:")
+            for rf in future["risk_factors"]:
+                print(f"    • {rf}")
+                
     # Recommendations
-    recommendations = report["recommendations"]
-    print(f"\n💡 RECOMMENDATIONS")
-    
-    if recommendations["immediate_actions"]:
-        print(f"  Immediate Actions:")
-        for i, action in enumerate(recommendations["immediate_actions"], 1):
-            print(f"    {i}. {action}")
-    
-    if recommendations["long_term_security"]:
-        print(f"  Long-term Security:")
-        for i, action in enumerate(recommendations["long_term_security"], 1):
-            print(f"    {i}. {action}")
+    if result.get("recommendations"):
+        print(f"\n💡 RECOMMENDATIONS")
+        for i, rec in enumerate(result["recommendations"], 1):
+            print(f"    {i}. {rec}")
 
 def main():
     parser = argparse.ArgumentParser(
@@ -222,7 +214,7 @@ def main():
 Examples:
   python main_analysis.py "John Doe's email is john@example.com"
   python main_analysis.py --file document.txt --detailed
-  python main_analysis.py --interactive --save-results
+  python main_analysis.py --interactive --save-results results.json
         """
     )
     
@@ -277,7 +269,7 @@ Examples:
         print_summary_report(result)
     
     # Save results if requested
-    if args.save_results:
+    if args.save_results and "error" not in result:
         try:
             # Handle datetime serialization
             def json_serial(obj):

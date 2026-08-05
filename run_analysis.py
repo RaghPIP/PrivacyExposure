@@ -10,7 +10,7 @@ This script demonstrates how to:
 
 from privacy_score.api_clients import APIClient
 from privacy_score.ner_extractor import NERExtractor
-from privacy_score.ml_model import MLModel
+from privacy_score.ml_model_fixed import MLModel
 from privacy_score.scoring import PrivacyScoreCalculator
 import json
 

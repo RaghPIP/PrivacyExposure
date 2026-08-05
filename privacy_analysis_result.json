@@ -1,0 +1,5367 @@
+{
+  "email": "test@example.com",
+  "overall_score": 79.94544789101694,
+  "risk_level": "high",
+  "leaked_details": {
+    "total_breaches": 204,
+    "data_types_exposed": [
+      "Email addresses",
+      "Passwords",
+      "Usernames"
+    ],
+    "breach_timeline": [
+      {
+        "name": "Factual",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Chess",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "BigBasket",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "7-Eleven",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Jefit",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "8tracks",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Morele.net",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Win7VistaForum",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Tracelo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Animoto",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GSMHosting",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "TravelOklahoma",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Instagram",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GameSalad",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "CashCrate",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "AntiPublicCombo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GoGames",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "TLDRtech",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Eye4fraud",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "LinkedIn",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ToonDoo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Naz.API",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Amtrak",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "HauteLook",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Truthfinder",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "JobandTalent",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "PostMillennial",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "XKCD",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Chegg",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SwordFantasy",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "CarGurus",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MemeChat",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "PPCGeeks",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MyFitnessPal",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WeHeartIt",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "HeroesofNewerth",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "EyeEm",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Tumblr",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WHMCS",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Adobe",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "PayAsuGym",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Wanelo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Kaneva",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Mathway",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MyVidster-2025",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "500px",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Verifications",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Duolingo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Promo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "HeritageFoundation",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "OMGPOP",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Twitter",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Audi",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Sonicbids",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Dunzo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Zynga",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "LiveAuctioneers",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Gemplex",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Zacks",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Imesh",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bolt",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "CouponMom",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "BTC-E",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GFAN",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "JoyGames",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Dodonew",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Wakanim",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Poshmark",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GPSUnderground",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Teespring",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bukalapak",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "EatStreet",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Disqus",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Mpgh",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Pemiblanc",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Livejournal",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SongTrivia2",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Charter",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "VK",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MarcusMillichap",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Gemini",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GiantTiger",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ExploitIN",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ameriprise",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Shein",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "OGusers-2020",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Funimation",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "FlexBooker",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "TheSquare",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "7k7k",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "LazadaRedmart",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SlideTeam",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Last.fm",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "R2games",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Canva",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Dropbox",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ADT",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Luxottica",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GlendaleCommunityCollege",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Wedmegood",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ShareThis",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "AnimeGame",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ATT-Speculated",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "InstantCheckmate",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ledger",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ticketek",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Welhof",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "KomplettFritid",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "TrueFire",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Paidwork",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Trello",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Artsy",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "StarTribune",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Sysco",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ArmorGames",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GeniusU",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Sphero",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Zomato",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Dailymotion",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Reincubate",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WashingtonStateFoodWorkerCard",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Petflow",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ticketcounter",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MyHeritage",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Baydoner",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "000webhost",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MCBans",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Scentbird",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Zoomcar",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "StockX",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bitly",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "McGrawHill",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bookmate",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Cit0day",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Glofox",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bonobos",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Yahoo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Patreon",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ACTMobile",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Minted",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "OwnedCore",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Epik",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WebHostingTalk",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Nitro",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Wishbone",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Payhere",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ClickASnap",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Roll20",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SchenkYou",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SoundCloud",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "NetEase",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Roblox",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "AlienStealerLogs",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Apollo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "BitcoinTalk",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ixigo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "LimeVPN",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WIRED",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Imavex",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Bookcrossing",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Betterment",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "MalindoAir",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Ticketfly",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Stratfor",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "WoFlow",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ClearvoiceSurveys",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "LeSlipFrancais",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Parkmobile",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Addi",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Houzz",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Swvl",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "ZenBusiness",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Peatix",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Collection-1",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Dubsmash",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "AnimeLeague",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "SoarGames",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Yatra",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Sitepoint",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Elance",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Avvo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Diet",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "NeimanMarcus",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "1Win",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Nihonomaru",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Twitter-Scraped",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "KitchenPal",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Coinmarketcap",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "StrongholdKingdoms",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "GameSprite",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Havenly",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "HomeChef",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Zacks-2024",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Lifeboat",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "BreachForum",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Cafepress",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Aura",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Gaadi",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Coinmama",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Appen",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Condo",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "CDEK",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Wattpad",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      },
+      {
+        "name": "Xsplit",
+        "date": "Unknown",
+        "data_classes": [
+          "Email addresses",
+          "Passwords",
+          "Usernames"
+        ],
+        "verified": true
+      }
+    ],
+    "sensitive_data_exposed": [
+      {
+        "type": "Passwords",
+        "source": "Factual",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Chess",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "BigBasket",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "7-Eleven",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Jefit",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "8tracks",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Morele.net",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Win7VistaForum",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Tracelo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Animoto",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GSMHosting",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "TravelOklahoma",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Instagram",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GameSalad",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "CashCrate",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "AntiPublicCombo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GoGames",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "TLDRtech",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Eye4fraud",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "LinkedIn",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ToonDoo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Naz.API",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Amtrak",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "HauteLook",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Truthfinder",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "JobandTalent",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "PostMillennial",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "XKCD",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Chegg",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SwordFantasy",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "CarGurus",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MemeChat",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "PPCGeeks",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MyFitnessPal",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WeHeartIt",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "HeroesofNewerth",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "EyeEm",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Tumblr",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WHMCS",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Adobe",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "PayAsuGym",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Wanelo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Kaneva",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Mathway",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MyVidster-2025",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "500px",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Verifications",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Duolingo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Promo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "HeritageFoundation",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "OMGPOP",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Twitter",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Audi",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Sonicbids",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Dunzo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Zynga",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "LiveAuctioneers",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Gemplex",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Zacks",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Imesh",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bolt",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "CouponMom",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "BTC-E",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GFAN",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "JoyGames",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Dodonew",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Wakanim",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Poshmark",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GPSUnderground",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Teespring",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bukalapak",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "EatStreet",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Disqus",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Mpgh",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Pemiblanc",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Livejournal",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SongTrivia2",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Charter",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "VK",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MarcusMillichap",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Gemini",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GiantTiger",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ExploitIN",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ameriprise",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Shein",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "OGusers-2020",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Funimation",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "FlexBooker",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "TheSquare",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "7k7k",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "LazadaRedmart",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SlideTeam",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Last.fm",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "R2games",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Canva",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Dropbox",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ADT",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Luxottica",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GlendaleCommunityCollege",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Wedmegood",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ShareThis",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "AnimeGame",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ATT-Speculated",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "InstantCheckmate",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ledger",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ticketek",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Welhof",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "KomplettFritid",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "TrueFire",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Paidwork",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Trello",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Artsy",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "StarTribune",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Sysco",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ArmorGames",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GeniusU",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Sphero",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Zomato",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Dailymotion",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Reincubate",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WashingtonStateFoodWorkerCard",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Petflow",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ticketcounter",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MyHeritage",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Baydoner",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "000webhost",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MCBans",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Scentbird",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Zoomcar",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "StockX",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bitly",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "McGrawHill",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bookmate",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Cit0day",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Glofox",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bonobos",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Yahoo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Patreon",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ACTMobile",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Minted",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "OwnedCore",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Epik",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WebHostingTalk",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Nitro",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Wishbone",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Payhere",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ClickASnap",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Roll20",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SchenkYou",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SoundCloud",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "NetEase",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Roblox",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "AlienStealerLogs",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Apollo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "BitcoinTalk",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ixigo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "LimeVPN",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WIRED",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Imavex",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Bookcrossing",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Betterment",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "MalindoAir",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Ticketfly",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Stratfor",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "WoFlow",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ClearvoiceSurveys",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "LeSlipFrancais",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Parkmobile",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Addi",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Houzz",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Swvl",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "ZenBusiness",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Peatix",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Collection-1",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Dubsmash",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "AnimeLeague",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "SoarGames",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Yatra",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Sitepoint",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Elance",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Avvo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Diet",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "NeimanMarcus",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "1Win",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Nihonomaru",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Twitter-Scraped",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "KitchenPal",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Coinmarketcap",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "StrongholdKingdoms",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "GameSprite",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Havenly",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "HomeChef",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Zacks-2024",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Lifeboat",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "BreachForum",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Cafepress",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Aura",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Gaadi",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Coinmama",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Appen",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Condo",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "CDEK",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Wattpad",
+        "date": "Unknown"
+      },
+      {
+        "type": "Passwords",
+        "source": "Xsplit",
+        "date": "Unknown"
+      }
+    ],
+    "personal_data_risk": {
+      "entity_count": 4,
+      "high_risk_entities": [
+        {
+          "text": "555-123-4567",
+          "type": "PHONE",
+          "risk_weight": 0.85
+        },
+        {
+          "text": "John Doe'",
+          "type": "PERSON",
+          "risk_weight": 0.8
+        }
+      ],
+      "risk_score": 3.05
+    }
+  },
+  "leak_locations": {
+    "sources": [
+      {
+        "name": "Factual",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Chess",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "BigBasket",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "7-Eleven",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Jefit",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "8tracks",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Morele.net",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Win7VistaForum",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Tracelo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Animoto",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GSMHosting",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "TravelOklahoma",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Instagram",
+        "category": "social_media",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GameSalad",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "CashCrate",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "AntiPublicCombo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GoGames",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "TLDRtech",
+        "category": "technology",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Eye4fraud",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "LinkedIn",
+        "category": "social_media",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ToonDoo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Naz.API",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Amtrak",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "HauteLook",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Truthfinder",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "JobandTalent",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "PostMillennial",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "XKCD",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Chegg",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SwordFantasy",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "CarGurus",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MemeChat",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "PPCGeeks",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MyFitnessPal",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WeHeartIt",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "HeroesofNewerth",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "EyeEm",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Tumblr",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WHMCS",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Adobe",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "PayAsuGym",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Wanelo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Kaneva",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Mathway",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MyVidster-2025",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "500px",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Verifications",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Duolingo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Promo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "HeritageFoundation",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "OMGPOP",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Twitter",
+        "category": "social_media",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Audi",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Sonicbids",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Dunzo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Zynga",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "LiveAuctioneers",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Gemplex",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Zacks",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Imesh",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bolt",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "CouponMom",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "BTC-E",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GFAN",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "JoyGames",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Dodonew",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Wakanim",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Poshmark",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GPSUnderground",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Teespring",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bukalapak",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "EatStreet",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Disqus",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Mpgh",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Pemiblanc",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Livejournal",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SongTrivia2",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Charter",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "VK",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MarcusMillichap",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Gemini",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GiantTiger",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ExploitIN",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ameriprise",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Shein",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "OGusers-2020",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Funimation",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "FlexBooker",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "TheSquare",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "7k7k",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "LazadaRedmart",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SlideTeam",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Last.fm",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "R2games",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Canva",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Dropbox",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ADT",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Luxottica",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GlendaleCommunityCollege",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Wedmegood",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ShareThis",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "AnimeGame",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ATT-Speculated",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "InstantCheckmate",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ledger",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ticketek",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Welhof",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "KomplettFritid",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "TrueFire",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Paidwork",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Trello",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Artsy",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "StarTribune",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Sysco",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ArmorGames",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GeniusU",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Sphero",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Zomato",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Dailymotion",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Reincubate",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WashingtonStateFoodWorkerCard",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Petflow",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ticketcounter",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MyHeritage",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Baydoner",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "000webhost",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MCBans",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Scentbird",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Zoomcar",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "StockX",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bitly",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "McGrawHill",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bookmate",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Cit0day",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Glofox",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bonobos",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Yahoo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Patreon",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ACTMobile",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Minted",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "OwnedCore",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Epik",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WebHostingTalk",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Nitro",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Wishbone",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Payhere",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ClickASnap",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Roll20",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SchenkYou",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SoundCloud",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "NetEase",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Roblox",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "AlienStealerLogs",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Apollo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "BitcoinTalk",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ixigo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "LimeVPN",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WIRED",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Imavex",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Bookcrossing",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Betterment",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "MalindoAir",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Ticketfly",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Stratfor",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "WoFlow",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ClearvoiceSurveys",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "LeSlipFrancais",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Parkmobile",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Addi",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Houzz",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Swvl",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "ZenBusiness",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Peatix",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Collection-1",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Dubsmash",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "AnimeLeague",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "SoarGames",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Yatra",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Sitepoint",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Elance",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Avvo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Diet",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "NeimanMarcus",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "1Win",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Nihonomaru",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Twitter-Scraped",
+        "category": "social_media",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "KitchenPal",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Coinmarketcap",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "StrongholdKingdoms",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "GameSprite",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Havenly",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "HomeChef",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Zacks-2024",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Lifeboat",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "BreachForum",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Cafepress",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Aura",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Gaadi",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Coinmama",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Appen",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Condo",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "CDEK",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Wattpad",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      },
+      {
+        "name": "Xsplit",
+        "category": "unknown",
+        "date": "Unknown",
+        "risk_score": 0.6666666666666666
+      }
+    ],
+    "categories": {
+      "unknown": 199,
+      "social_media": 4,
+      "technology": 1
+    },
+    "risk_by_source": {
+      "Factual": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Chess": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "BigBasket": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "7-Eleven": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Jefit": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "8tracks": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Morele.net": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Win7VistaForum": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Tracelo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Animoto": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GSMHosting": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "TravelOklahoma": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Instagram": {
+        "category": "social_media",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GameSalad": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "CashCrate": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "AntiPublicCombo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GoGames": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "TLDRtech": {
+        "category": "technology",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Eye4fraud": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "LinkedIn": {
+        "category": "social_media",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ToonDoo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Naz.API": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Amtrak": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "HauteLook": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Truthfinder": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "JobandTalent": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "PostMillennial": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "XKCD": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Chegg": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SwordFantasy": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "CarGurus": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MemeChat": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "PPCGeeks": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MyFitnessPal": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WeHeartIt": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "HeroesofNewerth": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "EyeEm": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Tumblr": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WHMCS": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Adobe": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "PayAsuGym": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Wanelo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Kaneva": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Mathway": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MyVidster-2025": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "500px": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Verifications": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Duolingo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Promo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "HeritageFoundation": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "OMGPOP": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Twitter": {
+        "category": "social_media",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Audi": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Sonicbids": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Dunzo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Zynga": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "LiveAuctioneers": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Gemplex": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Zacks": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Imesh": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bolt": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "CouponMom": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "BTC-E": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GFAN": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "JoyGames": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Dodonew": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Wakanim": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Poshmark": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GPSUnderground": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Teespring": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bukalapak": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "EatStreet": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Disqus": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Mpgh": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Pemiblanc": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Livejournal": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SongTrivia2": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Charter": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "VK": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MarcusMillichap": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Gemini": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GiantTiger": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ExploitIN": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ameriprise": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Shein": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "OGusers-2020": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Funimation": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "FlexBooker": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "TheSquare": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "7k7k": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "LazadaRedmart": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SlideTeam": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Last.fm": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "R2games": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Canva": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Dropbox": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ADT": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Luxottica": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GlendaleCommunityCollege": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Wedmegood": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ShareThis": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "AnimeGame": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ATT-Speculated": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "InstantCheckmate": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ledger": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ticketek": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Welhof": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "KomplettFritid": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "TrueFire": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Paidwork": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Trello": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Artsy": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "StarTribune": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Sysco": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ArmorGames": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GeniusU": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Sphero": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Zomato": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Dailymotion": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Reincubate": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WashingtonStateFoodWorkerCard": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Petflow": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ticketcounter": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MyHeritage": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Baydoner": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "000webhost": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MCBans": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Scentbird": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Zoomcar": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "StockX": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bitly": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "McGrawHill": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bookmate": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Cit0day": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Glofox": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bonobos": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Yahoo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Patreon": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ACTMobile": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Minted": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "OwnedCore": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Epik": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WebHostingTalk": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Nitro": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Wishbone": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Payhere": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ClickASnap": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Roll20": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SchenkYou": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SoundCloud": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "NetEase": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Roblox": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "AlienStealerLogs": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Apollo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "BitcoinTalk": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ixigo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "LimeVPN": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WIRED": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Imavex": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Bookcrossing": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Betterment": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "MalindoAir": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Ticketfly": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Stratfor": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "WoFlow": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ClearvoiceSurveys": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "LeSlipFrancais": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Parkmobile": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Addi": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Houzz": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Swvl": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "ZenBusiness": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Peatix": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Collection-1": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Dubsmash": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "AnimeLeague": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "SoarGames": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Yatra": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Sitepoint": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Elance": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Avvo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Diet": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "NeimanMarcus": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "1Win": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Nihonomaru": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Twitter-Scraped": {
+        "category": "social_media",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "KitchenPal": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Coinmarketcap": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "StrongholdKingdoms": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "GameSprite": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Havenly": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "HomeChef": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Zacks-2024": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Lifeboat": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "BreachForum": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Cafepress": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Aura": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Gaadi": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Coinmama": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Appen": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Condo": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "CDEK": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Wattpad": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      },
+      "Xsplit": {
+        "category": "unknown",
+        "risk_score": 0.6666666666666666,
+        "verified": true
+      }
+    }
+  },
+  "future_risk_prediction": {
+    "ml_available": true,
+    "predicted_risk_score": 0.9945447891016935,
+    "estimated_risk": "low",
+    "risk_factors": [
+      "High number of previous breaches",
+      "Sensitive data previously exposed"
+    ],
+    "confidence": 0.92
+  },
+  "recommendations": [
+    "Change passwords for all affected accounts immediately",
+    "Enable two-factor authentication on all accounts",
+    "Monitor credit reports for suspicious activity",
+    "Consider identity theft protection services",
+    "Consider using a different email for sensitive accounts",
+    "Regularly audit your online account security"
+  ],
+  "timestamp": "2026-08-04T22:52:30.702335"
+}
